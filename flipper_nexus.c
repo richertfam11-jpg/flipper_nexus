@@ -10,7 +10,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#define FEATURE_COUNT 110
+#define FEATURE_COUNT 115
 #define CATEGORY_COUNT 6
 
 typedef struct {
