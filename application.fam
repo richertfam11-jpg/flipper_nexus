@@ -1,0 +1,15 @@
+
+App(
+    appid="flipper_nexus",
+    name="FLIPPER NEXUS",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flipper_nexus_app",
+    stack_size=4 * 1024,
+    requires=[
+        "gui",
+    ],
+    fap_category="Tools",
+    fap_description="NEXUS BLE NFC IR Toolkit",
+    fap_author="NEXUS",
+)
+
